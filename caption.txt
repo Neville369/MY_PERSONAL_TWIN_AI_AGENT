@@ -1,0 +1,8 @@
+Excited to share a project Iâ€™ve been building: my Personal Digital Twin ðŸ¤–
+
+Itâ€™s an AI-powered chat experience that lets visitors ask about my career, background, skills, and experience. I built the interface with Gradio and connected it to Gemini, with tools to capture follow-up requests and questions the assistant canâ€™t answer yet.
+
+This project has been a great way to explore how AI, personal knowledge, and thoughtful product design can come together. Thereâ€™s more to build, and Iâ€™m looking forward to improving it!
+
+#AI #GenerativeAI #DigitalTwin #GeminiAI #Python #Gradio #BuildInPublic #SoftwareDevelopment #PersonalProjects
+
