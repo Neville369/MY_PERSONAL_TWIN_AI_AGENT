@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local profile, contact data, and notebooks
+workSpace/
+
+# Screenshots may include personal information
+images/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
